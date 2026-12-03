@@ -16,7 +16,10 @@ Run:  python3 main.py
 
 import os
 import struct
+import sys
 import zlib
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from font import FONTS
 
